@@ -32,6 +32,7 @@ APPS=(
 "ajeetdsouza/zoxide"
 "AlexsJones/llmfit"
 "ollama/ollama"
+"muesli/duf"
 )
 
 printf "%s\n" "${APPS[@]}" | fzf \
