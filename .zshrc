@@ -8,14 +8,13 @@ DISABLE_UPDATE_PROMPT="true"
 
 # Stock
 alias v="micro -softwrap true -diffgutter true -rmtrailingws true -tabstospaces true -tabmovement true -savecursor true -scrollbar true -xterm true -ruler false"
-alias s="subl"
+alias s="spice"
 alias x="exit"
 alias targz="tar xvzf"
 alias mv="mv -iv"
 alias cp="cp -iv"
 alias mkdir="mkdir -vp"
 alias f="find ./ -name"
-alias g="spice"
 function mkf {
     mkdir -vp $1 && cd $1
 }
@@ -72,7 +71,6 @@ alias n='docker run --net=host --rm -it --init -v "$PWD":/dockervolume -w /docke
 alias dc="docker compose"
 alias dcd="docker compose down"
 alias dcu="docker compose up"
-alias b="spice"
 
 #https://stackoverflow.com/questions/26961371/switch-on-another-branch-create-if-not-exists-without-checking-if-already-exi
 #function bb {
