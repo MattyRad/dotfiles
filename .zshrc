@@ -162,3 +162,7 @@ rgs() {
 export PATH
 
 alias eget-common="~/.dotfiles/eget-common.sh"
+
+_ibeam() { print -n '\e[6 q' }
+precmd_functions+=(_ibeam)
+_ibeam
